@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teras Konco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>☕ Teras Konco</h2>
+
+    <div class="menu">
+
+        <div class="card" onclick="tambah('Teh Jus',2500)">
+            <img src="img/Es Teh.jpeg">
+            <p>Teh Jus</p><span>Rp2.500</span>
+        </div>
+
+        <div class="card" onclick="tambah('Teh Tarik',5000)">
+            <img src="img/Teh Tarik.jpeg">
+            <p>Teh Tarik</p><span>Rp5.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Teh Anget',2000)">
+            <img src="img/Teh Anget.jpeg">
+            <p>Teh Anget</p><span>Rp2.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Susu',4000)">
+            <img src="img/Es Susu.jpeg">
+            <p>Susu</p><span>Rp4.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Susu Jahe',5000)">
+            <img src="img/Susu Jahe.jpeg">
+            <p>Susu Jahe</p><span>Rp5.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Kopi Hitam',4000)">
+            <img src="img/Kopi Hitam.jpeg">
+            <p>Kopi Hitam</p><span>Rp4.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Kopi GoodDay',4000)">
+            <img src="img/Goodday Panas.jpeg">
+            <p>Kopi GoodDay</p><span>Rp4.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('GoodDay Freez',5000)">
+            <img src="img/Goodday Freez.jpeg">
+            <p>GoodDay Freez</p><span>Rp5.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Nutrisari',5000)">
+            <img src="img/Nutri Sari.jpeg">
+            <p>Nutrisari</p><span>Rp5.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Drink Bengbeng',5000)">
+            <img src="img/Drink Bengbeng.jpeg">
+            <p>Drink Bengbeng</p><span>Rp5.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Milo',7000)">
+            <img src="img/Milo.jpeg">
+            <p>Milo</p><span>Rp7.000</span>
+        </div>
+
+        <div class="card" onclick="tambah('Chocolatos',5000)">
+            <img src="img/Es Chocolathos.jpeg">
+            <p>Chocolatos</p><span>Rp5.000</span>
+        </div>
+
+    </div>
+
+    <!-- KERANJANG -->
+    <h3>🛒 Keranjang</h3>
+    <div id="keranjang"></div>
+
+    <h3>Total: Rp <span id="total">0</span></h3>
+
+    <button onclick="checkout()">Bayar</button>
+</div>
+
+<!-- POPUP QR -->
+<div id="popupQR" class="popup">
+    <div class="popup-content">
+        <h3>Scan QR</h3>
+        <img src="img/QR.jpeg" width="150">
+        <p>Total: Rp <span id="totalBayar"></span></p>
+
+        <button onclick="cetakStruk()">Cetak Struk</button>
+        <button onclick="selesai()">Selesai</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
